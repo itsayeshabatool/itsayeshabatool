@@ -1,4 +1,4 @@
-# Hi, I'm Ayesha Batool 👋
+# Hi, I'm Ayesha Batool 
 
 **Frontend Developer** | React · Tailwind CSS · JavaScript
 
@@ -18,10 +18,9 @@ I build clean, responsive websites for small businesses and startups, from landi
 ## Featured Projects
 
 - 💼 **[Portfolio Website](https://itsayeshabatool.github.io/Ayesha-Batool2.0/)**: my personal portfolio
-- 🤖 **[Chatbot](https://github.com/itsayeshabatool/-chatbot)**: JavaScript chatbot project
 - 🍽️ **Restaurant Website**: coming soon
 
 ## Let's Work Together
 
-📧 Email: itsayeshabatool
+📧 Email: itsayeshabatool@gmail.com
 🔗 LinkedIn: https://www.linkedin.com/in/ayeshabatool25/
