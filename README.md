@@ -1,6 +1,6 @@
 # Hi, I'm Ayesha Batool 
 
-**Frontend Developer**
+**Frontend Developer from Pakistan**
 
 I build clean, responsive and user-friendly websites using HTML, CSS, JavaScript, React and Bootstrap. I also design interfaces in Figma before building them.
 
@@ -15,15 +15,26 @@ I build clean, responsive and user-friendly websites using HTML, CSS, JavaScript
 
 ## 🚀 Featured Projects
 
-- **[Portfolio Website](https://itsayeshabatool.github.io/Ayesha-Batool2.0/)**: Personal portfolio with Home, About, Services, Projects and Contact sections. Built with HTML, CSS and JavaScript.
+All projects are live demos ...
 
+| Project | Description |
+|---|---|
+| [Smart Analytics Dashboard](https://itsayeshabatool.github.io/Ayesha-Batool2.0/projects/smart-analytics-dashboard/index.html) | Responsive dashboard with charts, filters and data visualization |
+| [SAS Product Landing](https://itsayeshabatool.github.io/Ayesha-Batool2.0/projects/sas-product-landing/index.html) | Product landing page with pricing, features and animated sections |
+| [Aurora UI](https://itsayeshabatool.github.io/Ayesha-Batool2.0/projects/aurora-ui/index.html) | UI kit showcase with components, tokens and layout patterns |
+| [COD Snippet Manager](https://itsayeshabatool.github.io/Ayesha-Batool2.0/projects/cod-snippet-manager/index.html) | Save, tag, search and copy code snippets |
+| [Team Collaboration App](https://itsayeshabatool.github.io/Ayesha-Batool2.0/projects/team-collaboration-app/index.html) | Boards, tasks and team views with a clean layout |
+| [Startup Agency Landing](https://itsayeshabatool.github.io/Ayesha-Batool2.0/projects/startup-agency-landing/index.html) | Agency website with services, highlights and strong calls to action |
+| [Image Compressor Tool](https://itsayeshabatool.github.io/Ayesha-Batool2.0/projects/image-compressor-tool/index.html) | Compress and preview images in the browser |
+
+👉 **[See all projects on my portfolio](https://itsayeshabatool.github.io/Ayesha-Batool2.0/)** · [Source code](https://github.com/itsayeshabatool/Ayesha-Batool2.0)
 
 ## 💼 What I Offer
 
 - Responsive landing pages and business websites
 - Portfolio websites
+- Dashboards and web tools
 - Converting Figma designs into working web pages
-- React and Bootstrap based user interfaces
 
 ## 📫 Let's Work Together
 
