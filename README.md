@@ -16,7 +16,7 @@ I build clean, responsive and user-friendly websites using HTML, CSS, JavaScript
 ## 🚀 Featured Projects
 
 - **[Portfolio Website](https://itsayeshabatool.github.io/Ayesha-Batool2.0/)**: Personal portfolio with Home, About, Services, Projects and Contact sections. Built with HTML, CSS and JavaScript.
-- **[Chatbot UI](https://github.com/itsayeshabatool/-chatbot)**: Chatbot interface built with JavaScript.
+
 
 ## 💼 What I Offer
 
